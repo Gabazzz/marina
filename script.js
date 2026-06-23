@@ -7,7 +7,7 @@
 // 1. CONFIGURAÇÕES GERAIS E TELEFONE DO CLIENTE
 // ==========================================
 // Altere o número abaixo para o WhatsApp real do cliente (Apenas números com DDI + DDD)
-const CLIENT_WHATSAPP = "5579999999999"; // Provisório de Aracaju-SE
+const CLIENT_WHATSAPP = "5579981608062"; // WhatsApp Oficial da Empresa
 const CLIENT_EMAIL = "MARINACOUTONINA@GMAIL.COM";
 
 // ==========================================
